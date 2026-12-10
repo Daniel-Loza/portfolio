@@ -14,7 +14,7 @@ title: Coursework
 
 # Relevant Coursework
 
-## Spring 2026
+## Spring 2027
 
 ECE 2040 *Circuit Analysis*
 
