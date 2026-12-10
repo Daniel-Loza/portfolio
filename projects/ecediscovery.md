@@ -30,7 +30,7 @@ After design revisions, I successfully fabricated and soldered components to the
 
 Image: PCB in KiCad
 
-![cad  view of pcb](ecediscoverycad.png)
+![cad  view of pcb](ecediscovery/cad.png)
 
 ## Issues
 
@@ -38,7 +38,7 @@ Besides previously described fabrication issues, I also encountered other diffic
 
 Image: All fabricated prototypes
 
-![all fabricated prototypes](ecediscoveryprototypes.jpg)
+![all fabricated prototypes](ecediscovery/prototypes.jpg)
 
 ## The Outcome
 
@@ -46,4 +46,4 @@ The final result of this project is a two-layered triangular printed circuit boa
 
 GIF: Final design
 
-![final design](ecediscoveryfinal.gif)
+![final design](ecediscovery/final.gif)
