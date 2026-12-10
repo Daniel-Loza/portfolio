@@ -14,20 +14,6 @@ title: Coursework
 
 # Relevant Coursework
 
-## Transfer Credit
-
-*Physics 1: Mechanics*
-
-*Physics 2: Electricity and Magnetism*
-
-## Fall 2026
-
-ECE 2020 *Digital System Design*
-
-MATH 1554 *Linear Algebra*
-
-MATH 2551 *Multivariable Calculus*
-
 ## Spring 2026
 
 ECE 2040 *Circuit Analysis*
@@ -38,4 +24,18 @@ ECE 2035 *Programming for Hardware/Software Systems*
 
 MATH 2552 *Differential Equations*
 
-VIP 2601 *Vertically Integrated Project*
+VIP 2601 *Vertically Integrated Project* "Chip Scale Power & Energy"
+
+## Fall 2026
+
+ECE 2020 *Digital System Design*
+
+MATH 1554 *Linear Algebra*
+
+MATH 2551 *Multivariable Calculus*
+
+## Transfer Credit
+
+*Physics 1: Mechanics*
+
+*Physics 2: Electricity and Magnetism*
